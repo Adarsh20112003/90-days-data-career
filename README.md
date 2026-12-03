@@ -10,3 +10,21 @@ Data Science placements.
 - Jupyter Notebook
 - First Python program
 - Git and GitHub
+
+## Day 2 - NumPy Fundamentals
+
+### Topics Covered
+- NumPy arrays
+- Array properties
+- Indexing and slicing
+- Mathematical operations
+- Statistical functions
+- Boolean filtering
+- Array reshaping
+
+### Mini Project
+Weekly Retail Sales Analysis using NumPy.
+
+### Skills Acquired
+Numerical computation, data manipulation, statistical analysis and business insight generation.
+
